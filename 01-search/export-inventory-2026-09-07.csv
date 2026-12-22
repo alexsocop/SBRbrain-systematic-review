@@ -1,0 +1,5 @@
+search_date,source,export_filename,records_before_deduplication
+2026-09-07,PubMed,PubMed_csv-SharedBook-set.csv,37
+2026-09-07,Scopus,scopus_export_Sep 7-2026_a2ac5b0f-8a1c-49dd-ae3f-202fb5877172.csv,37
+2026-09-07,ERIC via EBSCOhost,EBSCO-Metadata-2026_09_07.csv,4
+2026-09-07,ERIC via ProQuest,ProQuestDocuments-2026-09-07.txt,3
