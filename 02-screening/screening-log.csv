@@ -1,0 +1,49 @@
+worksheet_row,doi,original_code,original_full_text_code,final_outcome,exclusion_reason,table_1_report_id,decision_source
+2,10.1111/ejn.15347,2,0,Full-text exclusion,Neural assessment restricted to the neonatal period,,Workbook and manuscript Results
+3,10.1016/j.jpeds.2019.07.008,2,0,Full-text exclusion,No eligible neural measure,,Workbook and manuscript Results
+4,10.1038/s41390-022-02419-8,3,,Title and abstract exclusion,No relevant neural measure,,Workbook
+5,10.1111/mbe.12103,3,,Title and abstract exclusion,No relevant neural measure,,Workbook
+6,10.1001/jamapediatrics.2020.6709,4,,Title and abstract exclusion,No original empirical findings,,Workbook
+7,10.3390/ijerph19010526,3,,Title and abstract exclusion,No relevant neural measure,,Workbook
+8,10.1044/2020_JSLHR-19-00288,3,,Title and abstract exclusion,No relevant neural measure,,Workbook
+9,10.1111/apa.17257,3,,Title and abstract exclusion,No relevant neural measure,,Workbook
+10,10.1111/jcpp.13993,7,,Title and abstract exclusion,Clinical population,,Workbook
+11,10.1017/S0305000919000783,3,,Title and abstract exclusion,No relevant neural measure,,Workbook
+12,10.1017/S0305000921000696,3,,Title and abstract exclusion,No relevant neural measure,,Workbook
+13,10.1177/0023830919843158,6,,Title and abstract exclusion,No relevant developmental outcome,,Workbook
+14,10.1186/s13063-018-2700-x,4,,Title and abstract exclusion,No original empirical findings,,Workbook
+15,10.1111/desc.12859,3,,Title and abstract exclusion,No relevant neural measure,,Workbook
+16,10.1111/apa.13018,4,,Title and abstract exclusion,No original empirical findings,,Workbook
+17,10.1111/apa.16883,4,,Title and abstract exclusion,No original empirical findings,,Workbook
+18,10.1016/j.neuroimage.2021.118389,1,,Included,,12,Workbook and Table 1
+19,10.1016/j.jpeds.2017.08.037,1,,Included,,3,Workbook and Table 1
+20,10.1371/journal.pone.0177398,1,,Included,,4,Workbook and Table 1
+21,10.1371/journal.pone.0225445,1,,Included,,6,Workbook and Table 1
+22,10.1080/09297049.2023.2272339,1,,Included,,17,Workbook and Table 1
+23,10.1007/s11682-018-9985-y,1,,Included,,10,Workbook and Table 1
+24,10.1542/peds.2015-0359,1,,Included,,1,Workbook and Table 1
+25,10.1111/apa.15124,1,,Included,,9,Workbook and Table 1
+26,10.1093/cercor/bhad293,1,,Included,,16,Workbook and Table 1
+27,10.1007/s11881-016-0134-2,1,,Included,,2,Workbook and Table 1
+28,10.3389/fnhum.2021.741872,1,,Included,,11,Workbook and Table 1
+29,10.1016/j.bandc.2018.01.003,1,,Included,,5,Workbook and Table 1
+30,10.1016/j.bandc.2018.11.010,1,,Included,,7,Workbook and Table 1
+31,10.1089/brain.2023.0083,1,,Included,,18,Workbook and Table 1
+32,10.1111/apa.14841,1,,Included,,8,Workbook and Table 1
+33,10.1080/09297049.2022.2034774,1,,Included,,14,Workbook and Table 1
+34,10.1073/pnas.2414598122,1,,Included,,21,Workbook and Table 1
+35,10.1371/journal.pone.0272438,1,,Included,,13,Workbook and Table 1
+36,10.1111/mbe.12348,1,,Included,,15,Workbook and Table 1
+37,10.1002/brb3.71003,2,,Included,,19,Table 1
+38,10.1016/j.bandl.2025.105671,2,,Included,,24,Table 1
+39,10.1007/s11682-025-01037-2,2,,Included,,20,Table 1
+40,10.1371/journal.pone.0351177,2,,Included,,23,Table 1
+41,10.1044/2025_JSLHR-25-00448,2,,Included,,22,Table 1
+42,10.1055/a-2463-4327,3,,Title and abstract exclusion,No relevant neural measure,,Workbook
+43,10.3390/diseases14060193,7,,Title and abstract exclusion,Clinical population,,Workbook
+44,10.3390/children12111431,3,,Title and abstract exclusion,No relevant neural measure,,Workbook
+45,10.1017/S0305000924000357,3,,Title and abstract exclusion,No relevant neural measure,,Workbook
+46,10.1037/dev0002178,3,,Title and abstract exclusion,No relevant neural measure,,Workbook
+47,10.1542/peds.2024-069091,4,,Title and abstract exclusion,No original empirical findings,,Workbook
+48,10.1542/peds.2024-069090,4,,Title and abstract exclusion,No original empirical findings,,Workbook
+49,10.1007/978-981-96-6669-0_4,5,,Title and abstract exclusion,Ineligible publication type,,Workbook
