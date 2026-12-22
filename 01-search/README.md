@@ -20,7 +20,7 @@ The intended scope was English-language publications from 1 January 2015 to 31 A
 | ERIC via ProQuest | 3 |
 | **Total** | **81** |
 
-The total counts records across four exports, including overlapping results. It does not represent unique reports or studies. Two records remain under review for reconciliation with the screening log.
+The total counts records across four exports, including overlapping results. It does not represent unique reports or studies. The [screening documentation](../02-screening/) accounts for 31 duplicate entries, two manual removals before formal screening and 48 records in the screening log.
 
 ## Reuse
 
