@@ -1,0 +1,42 @@
+instrument,item,abbreviated_criterion,level_or_domain
+ACS,Q1,Clarity of sample eligibility criteria,Study
+ACS,Q2,Objective and standardised definition of the condition,Outcome
+ACS,Q3,Validity and reliability of exposure measurement,Study
+ACS,Q4,Validity and reliability of outcome measurement,Outcome
+ACS,Q5,Identification of relevant confounding factors,Study
+ACS,Q6,Adequacy of strategies addressing confounding,Outcome
+ACS,Q7,Appropriateness of statistical analysis,Result
+ACS,Q8,Adequacy of participant and setting descriptions,Study
+CS,Q1,Comparability and recruitment of exposure-defined groups,Selection and allocation
+CS,Q2,Consistency of exposure measurement across groups,Exposure classification
+CS,Q3,Validity and reliability of exposure measurement,Exposure classification
+CS,Q4,Identification of relevant confounding factors,Confounding
+CS,Q5,Adequacy of strategies addressing confounding,Confounding
+CS,Q6,Temporal precedence and absence of pre-existing outcomes at exposure,Temporal precedence
+CS,Q7,Validity and reliability of outcome measurement,Outcome measurement
+CS,Q8,Adequacy and reporting of follow-up duration,Outcome assessment
+CS,Q9,Completeness of follow-up and investigation of losses,Participant retention
+CS,Q10,Strategies addressing incomplete follow-up,Participant retention
+CS,Q11,Appropriateness of statistical analysis,Statistical conclusion validity
+RCT,Q1,Adequacy of randomisation,Selection and allocation
+RCT,Q2,Concealment of allocation,Selection and allocation
+RCT,Q3,Comparability of groups at baseline,Selection and allocation
+RCT,Q4,Blinding of participants,Intervention administration
+RCT,Q5,Blinding of intervention providers,Intervention administration
+RCT,Q6,Equivalence of treatment beyond the intervention contrast,Intervention administration
+RCT,Q7,Blinding of outcome assessors,Outcome measurement
+RCT,Q8,Consistency of outcome measurement procedures,Outcome measurement
+RCT,Q9,Reliability of outcome measurements,Outcome measurement
+RCT,Q10,Completeness of follow-up and investigation of losses,Participant retention
+RCT,Q11,Analysis according to original randomised allocation,Statistical conclusion validity
+RCT,Q12,Appropriateness of statistical analysis,Statistical conclusion validity
+RCT,Q13,Appropriateness of trial design and analysis of design deviations,Statistical conclusion validity
+QE,Q1,Temporal precedence of exposure relative to outcome,Temporal precedence
+QE,Q2,Presence of an independent control group,Selection and allocation
+QE,Q3,Comparability of participants across conditions,Confounding factors
+QE,Q4,Equivalence of treatment beyond the exposure or intervention of interest,Intervention administration
+QE,Q5,Multiple outcome measurements before and after intervention,Outcome measurement
+QE,Q6,Consistency of outcome measurement procedures,Outcome measurement
+QE,Q7,Reliability of outcome measurements,Outcome measurement
+QE,Q8,Completeness of follow-up and investigation of losses,Participant retention
+QE,Q9,Appropriateness of statistical analysis,Statistical conclusion validity

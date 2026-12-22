@@ -1,0 +1,25 @@
+table_1_report_id,report,synthesis_category,methodological_design,instrument,assessed_outcome,design_note
+1,Hutton et al. (2015),Correlational,Analytical cross-sectional,ACS,Story-listening BOLD activation,
+2,Powers et al. (2016),Correlational,Analytical cross-sectional,ACS,Phonological-processing BOLD activation,
+3,Hutton et al. (2017a),Correlational,Analytical cross-sectional,ACS,Story-listening BOLD activation,
+4,Hutton et al. (2017b),Correlational,Analytical cross-sectional,ACS,Story-listening BOLD activation and seed-based functional connectivity,
+5,Horowitz-Kraus et al. (2018),Correlational,Analytical cross-sectional,ACS,Story-listening functional connectivity,
+6,Farah et al. (2019),Intervention,Randomised controlled intervention,RCT,Story-listening EEG functional connectivity and graph-theoretical network measures,
+7,Greenwood et al. (2019),Correlational,Analytical cross-sectional,ACS,Resting-state functional connectivity,
+8,Twait et al. (2019),Intervention,Randomised controlled intervention,RCT,N200 and P300 amplitudes during the ANT,
+9,Hutton et al. (2020a),Correlational,Analytical cross-sectional,ACS,"White-matter microstructure (FA, AD, RD, MD)",
+10,Hutton et al. (2020b),Other,"Within-participant experimental comparison, fixed condition order",QE,Within- and between-network functional connectivity across story formats,"The quasi-experimental instrument was applied to within-participant or within-dyad experimental comparisons without documented random allocation. Item applicability was evaluated in relation to the repeated-measures design, as detailed in Supplementary Table S17."
+11,Ding et al. (2021),Correlational,Analytical cross-sectional,ACS,Prefrontal haemodynamic responses during initiating joint attention,
+12,Hasegawa et al. (2021),Other,"Within-participant experimental comparison, counterbalanced conditions",QE,MEG functional connectivity and graph-theoretical network measures across reader-familiarity conditions,"The quasi-experimental instrument was applied to within-participant or within-dyad experimental comparisons without documented random allocation. Item applicability was evaluated in relation to the repeated-measures design, as detailed in Supplementary Table S17."
+13,Wang et al. (2022),Correlational,Analytical cross-sectional,ACS,Occipital haemodynamic responses to visual omission,
+14,Zivan et al. (2022),Other,"Within-dyad experimental comparison, counterbalanced conditions",QE,Alpha-band interpersonal neural synchrony during interrupted and uninterrupted dialogic reading,"The quasi-experimental instrument was applied to within-participant or within-dyad experimental comparisons without documented random allocation. Item applicability was evaluated in relation to the repeated-measures design, as detailed in Supplementary Table S17."
+15,Shlomov et al. (2023),Intervention,Randomised active-controlled intervention,RCT,N200 amplitudes and latencies during the ANT,
+16,Zhai et al. (2023),Correlational,Analytical cross-sectional,ACS,Mother–child interpersonal neural synchrony during shared reading,
+17,Horowitz-Kraus et al. (2024),Correlational,Analytical cross-sectional,ACS,N200 and P300 amplitude and latency differences during the ANT,
+18,Hutton et al. (2024),Other,Within-participant narrative comparison with correlational analysis,QE,Differences in rhyming ability–functional connectivity associations across rhymed and unrhymed story conditions,"The quasi-experimental instrument was applied to within-participant or within-dyad experimental comparisons without documented random allocation. Item applicability was evaluated in relation to the repeated-measures design, as detailed in Supplementary Table S17. For Hutton et al. (2024), additional consideration was given to confounding and the validity of the correlational analyses involving individual rhyming ability, as documented in the supporting appraisal and additional methodological considerations accompanying Supplementary Table S17."
+19,Abu Ghanima et al. (2025),Intervention,Uncontrolled pre–post intervention,QE,Pre–post changes in interpersonal neural synchrony across spoken and literary Arabic reading conditions,
+20,Horowitz-Kraus et al. (2025),Correlational,Analytical cross-sectional,ACS,Story-listening functional connectivity and diffusion-map clustering,
+21,Turesky et al. (2025),Correlational,Longitudinal observational,CS,Longitudinal trajectories of brain structure and white-matter microstructure,
+22,Compton et al. (2026),Correlational,Analytical cross-sectional secondary analysis,ACS,BOLD indices of phonological and semantic functional specialisation and sensitivity,
+23,Sia et al. (2026),Correlational,Longitudinal observational,CS,Prefrontal haemodynamic responses during the DCCS task,
+24,Tretow et al. (2026),Correlational,Longitudinal observational,CS,Auditory N250 responses and their longitudinal changes,
